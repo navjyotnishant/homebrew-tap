@@ -1,26 +1,26 @@
 class Dun < Formula
   desc "Local-only git trailer standard for AI-attribution provenance"
   homepage "https://github.com/navjyotnishant/whodunit"
-  version "0.8.1"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/navjyotnishant/whodunit/releases/download/v0.8.1/dun_v0.8.1_darwin_arm64.tar.gz"
-      sha256 "cb3857ad92e37da61ba74b861da1f0696b4ec62095a74ce5692c5b64ca49a227"
+      url "https://github.com/navjyotnishant/whodunit/releases/download/v0.9.0/dun_v0.9.0_darwin_arm64.tar.gz"
+      sha256 "5e72981a61a4c8d5a0568d0eecd1d5be7724699b9ce3ae081ebdd07f03180765"
     else
-      url "https://github.com/navjyotnishant/whodunit/releases/download/v0.8.1/dun_v0.8.1_darwin_amd64.tar.gz"
-      sha256 "09b240ae9258eaf0f43dae8916bd4acc2634daf0efcbac6923027080be03c0cb"
+      url "https://github.com/navjyotnishant/whodunit/releases/download/v0.9.0/dun_v0.9.0_darwin_amd64.tar.gz"
+      sha256 "008a5887ca910c8df9466096c1522aec231ed64dece2e79bfce19371b893d1a8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/navjyotnishant/whodunit/releases/download/v0.8.1/dun_v0.8.1_linux_arm64.tar.gz"
-      sha256 "832a7ee61afcb4f6479280c8b40c4d892918efa691b798d9962cf79c6b3c4ba5"
+      url "https://github.com/navjyotnishant/whodunit/releases/download/v0.9.0/dun_v0.9.0_linux_arm64.tar.gz"
+      sha256 "e5867a6ecb40cfdae346407c0c42592ccec513d1669254700c3b3401c5cb2b20"
     else
-      url "https://github.com/navjyotnishant/whodunit/releases/download/v0.8.1/dun_v0.8.1_linux_amd64.tar.gz"
-      sha256 "b3e21ef0b519659fb2ae819150e5d51baafd499704b3073337aa08eb98085488"
+      url "https://github.com/navjyotnishant/whodunit/releases/download/v0.9.0/dun_v0.9.0_linux_amd64.tar.gz"
+      sha256 "6175fd4a78bfff5a297fbd9c2394110e22374e70d642ce2d558ebee9f6d00612"
     end
   end
 
